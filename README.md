@@ -45,7 +45,9 @@ Completed as a group final project for *Pengantar Analisis Survival* at Institut
 | `Log(Scale)` | 0.250 | — | 0.042 | Significant ($\sigma = 1.284$) |
 
 ### Model Selection
-**Cox Proportional Hazards** was selected as the final model due to its substantially lower AIC (**`366.36`** vs. **`413.80`**) and fully satisfied proportional hazards assumptions.
+**Cox Proportional Hazards** was selected as the final model because the proportional hazards assumption was satisfied (global Schoenfeld test, `p = 0.85`) and it does not require specifying a baseline hazard distribution. The Weibull AFT model led to the same main conclusion: tumor count was the only predictor significant at α = 5%.
+
+*Note: The two AIC values are not directly comparable, because Cox PH uses a partial likelihood while Weibull AFT uses a full likelihood.*
 
 ## How to Run
 
